@@ -3,7 +3,7 @@ import sys
 import random
 
 
-print("Welcome to the <PLACEHOLDER>")
+print("Welcome to the RANDOM SHITTY GAME!")
 print(" A random thing I have made")
 print("  ALPHA BUILD")
 print("   Wrote by Виктор Анатольевич!")
